@@ -3,6 +3,11 @@
   border-radius: 5px;
   padding: 1rem 0;
   margin: 1rem 0;
+  cursor: pointer;
+}
+
+.product:hover {
+  background-color: lightgray;
 }
 
 .product-detail {
@@ -12,4 +17,30 @@
 .product-price {
   font-weight: bold;
   font-size: 140%;
+}
+
+.products-page {
+  display: block;
+}
+
+@media (min-width: 992px) {
+  .products-page {
+    display: flex;
+  }
+}
+
+.products-main {
+  min-width: 0;
+}
+
+.product-list {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+@media (max-width: 960px) {
+  .products-page {
+    display: block;
+  }
 }
